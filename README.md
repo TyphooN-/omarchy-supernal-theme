@@ -1,5 +1,7 @@
 # Supernal
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/supernal)
+
 Supernal is a dark [Omarchy](https://omarchy.org/) theme built around **20 wallpapers**
 by [@supernalmystic](https://x.com/supernalmystic), including a set with
 [@eternalucis](https://x.com/eternalucis). The palette takes its colours from the
